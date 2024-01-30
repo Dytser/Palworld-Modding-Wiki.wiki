@@ -4,7 +4,6 @@ Specifically their "material slot names".
 
 ### Materials
 
-
 | Name | Material Slot name |
 | ---- | ---- |
 | Hair | MS_Hair |
