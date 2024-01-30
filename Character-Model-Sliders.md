@@ -47,5 +47,8 @@ When importing your FBX into Unreal make sure to go to
 And toggle on the "Import Morph Targets" before importing  
 ![Import Morph Targets, Contributed by FrancisLouis](https://cdn.discordapp.com/attachments/745288624299311155/1202031613123514438/Import_Morph_Targets.png?ex=65cbfa2d&is=65b9852d&hm=f5f928e3171da184f0d40402209d2f878b95076839d85635ff97ae0956a3bac2&)
 
+### Testing your shapekeys/morphtargets
+Open the mesh and click the morphs tab
+
 Research Contributed by:  
 FrancisLouis
