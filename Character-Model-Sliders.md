@@ -24,14 +24,28 @@ If you want to to function for both lower values and higher than 50% you need to
 | Legs | BS_Leg_min |
 | Arms | BS_Arm_min |
 
-## Adding Shapekeys
+## Controlling your shapekeys:
+### Adding Shapekeys
 Select your model and go to the data tab.  
-look beneath vertex groups section and click the + icon in the shapekeys
+look beneath vertex groups section and click the + icon in the shapekeys  
+![Adding Shapekeys](https://cdn.discordapp.com/attachments/745288624299311155/1202028860628013066/Adding_Shapekeys.png)  
+Now name them based on the table above.
 
-### Export
-When exporting to FBX ensure you toggle on "Tangent Space" inside the Geometry section  
-You can re import into blender again to double check that your shapekeys are intact before continuing into unreal.  
-![Credit goes to DankDC for image and tip](https://cdn.discordapp.com/attachments/1199074455528407060/1201044710635094066/image.png?ex=65c8630d&is=65b5ee0d&hm=1362f5e2ec75e0de01a8696269f2ccc4bf27286a442d3c7b7f5c1ffc3dfd740e&)
+### Editing Shapekeys
+To edit your shapekeys 
+**select** the one you would like to edit, Set its value to **1** and make sure to click the **"Edit"** button.  
+![Editing Shapekeys](https://cdn.discordapp.com/attachments/745288624299311155/1202028860926066759/Editing_a_shapekey.png)
+
+# Export and import into Unreal Engine
+## Exporting from Blender:
+When exporting to FBX its important to ensure that **"Apply Modifiers"** is turned off in the geometry tab.  
+![Apply Modifiers toggle, Contributed by FrancisLouis](https://cdn.discordapp.com/attachments/745288624299311155/1202028861177741403/FBX_Export_Turn_off_Modifiers.png)
+
+## Importing Into Unreal 5.11
+When importing your FBX into Unreal make sure to go to  
+**Mesh>Advanced**  
+And toggle on the "Import Morph Targets" before importing  
+![Import Morph Targets, Contributed by FrancisLouis](https://cdn.discordapp.com/attachments/745288624299311155/1202031613123514438/Import_Morph_Targets.png?ex=65cbfa2d&is=65b9852d&hm=f5f928e3171da184f0d40402209d2f878b95076839d85635ff97ae0956a3bac2&)
 
 Research Contributed by:  
 FrancisLouis
