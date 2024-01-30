@@ -1,5 +1,9 @@
 Skin and hair color is controlled by the materials on the models.
-Specifically their "material slot names"
+Specifically their "material slot names".
+---
+Skin on both face and Body uses the same material slot name.
+---
+Material on Hair and Brow is likely the same *Needs confirmation*
 
 | Name | Material Slot name |
 | ---- | ---- |
