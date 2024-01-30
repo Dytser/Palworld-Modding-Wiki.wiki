@@ -34,4 +34,4 @@ You can re import into blender again to double check that your shapekeys are int
 ![Credit goes to DankDC for image and tip](https://cdn.discordapp.com/attachments/1199074455528407060/1201044710635094066/image.png?ex=65c8630d&is=65b5ee0d&hm=1362f5e2ec75e0de01a8696269f2ccc4bf27286a442d3c7b7f5c1ffc3dfd740e&)
 
 Research Contributed by:  
-DankDC, 
+FrancisLouis
