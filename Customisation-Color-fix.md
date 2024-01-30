@@ -9,4 +9,4 @@ Specifically their "material slot names"
 
 
 Example on Cloth armor:
-![](https://cdn.discordapp.com/attachments/1199074455528407060/1202013790678294579/image.png)
+![Material Slot Example](https://cdn.discordapp.com/attachments/1199074455528407060/1202013790678294579/image.png)
