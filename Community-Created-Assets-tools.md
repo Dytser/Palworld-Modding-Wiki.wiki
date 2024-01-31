@@ -1,6 +1,6 @@
 # Material/Texture tools
 
-## Palworld skin Material Setup by SimVader22
+## Palworld Skin Material Setup by SimVader22
 Allows you to setup skin materials with complete control.
 ![](https://cdn.discordapp.com/attachments/1199074455528407060/1202069264320970842/image.png)
 
