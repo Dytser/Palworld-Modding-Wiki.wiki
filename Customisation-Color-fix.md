@@ -1,4 +1,4 @@
-## # This wiki page is outdated. Instead use the updated one at
+# This wiki page is outdated. Instead use the updated one at
 [Character Customization Colors at Pwmodding.wiki](https://pwmodding.wiki/docs/asset-swapping/advanced-asset-creation/CharacterCustomizationColors)
 
 ## Material Slots
